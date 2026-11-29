@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.5] - 2026-11-29
+
+#### Hinzugefügt
+- **Interaktiver Einrichtungs-Assistent (Onboarding)**: Bei Erstinstallation oder Update führt ein 10-stufiger Assistent verständlich durch Tastenkürzel, Rad-Bedienung, Funktionen, Audio- und Video-Einstellungen (inklusive Live-Kameravorschau), Schnellstart-Inhalte, Radio, Konverter und Updates. Der Assistent lässt sich jederzeit später über „Allgemein → Einrichtungs-Assistent“ erneut öffnen oder beim Schließen auf den nächsten Start verschieben.
+- **Modulare Plugin-Vorstellungen**: Neu eingeführte oder aktivierte Plugins (wie der Konverter) zeigen künftig eine kompakte Übersicht ihrer wichtigsten Funktionen direkt nach dem Start.
+- **Kamera-Abfrage bei Bildschirmaufnahmen konfigurierbar**: Im Vorab-Dialog vor einer Bildschirmaufnahme lässt sich die gewählte Antwort („Mit Kamera“ oder „Ohne Kamera“) per Häkchen dauerhaft merken; in den Video-Einstellungen kann das Verhalten jederzeit wieder auf „Immer vorher fragen“ zurückgestellt werden.
+
 ## [0.10.4] - 2026-11-27
 
 #### Hinzugefügt

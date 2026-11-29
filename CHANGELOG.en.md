@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.5] - 2026-11-29
+
+#### Added
+- **Interactive Setup Wizard (Onboarding)**: On fresh installs or updates, a 10-step wizard guides you through shortcuts, wheel controls, core plugins, audio and video setup (including live camera preview), quick-launch items, Radio, Converter, and updates. You can reopen it anytime under "General → Setup Wizard" or snooze it until the next launch when closing.
+- **Modular plugin introductions**: Newly introduced or enabled plugins (such as Converter) now show a compact highlight card summarizing their key features after launch.
+- **Configurable camera prompt before screen recording**: In the screen-recording preflight dialog, you can check "Remember choice" to skip asking every time; you can switch back to "Always ask before recording" anytime in Video settings.
+
 ## [0.10.4] - 2026-11-27
 
 #### Added
