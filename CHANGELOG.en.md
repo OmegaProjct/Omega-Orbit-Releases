@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.10.6] - 2026-12-11
+
+#### Added
+- **Save and open folders in quick-access Files**: In addition to individual files, you can now pick, save, and directly open entire folders in Windows Explorer from the Files menu. Dedicated File and Folder browse buttons are available in both Settings under "Files & Documents" and the wheel's plus menu, and pasted folder paths are detected automatically.
+
 ## [0.10.5] - 2026-11-29
 
 #### Added

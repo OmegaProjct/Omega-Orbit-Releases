@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.10.6] - 2026-12-11
+
+#### Hinzugefügt
+- **Ordner als Schnellzugriff speichern & direkt öffnen**: Im Bereich „Dateien“ lassen sich neben einzelnen Dateien nun auch komplette Ordner auswählen, hinterlegen und per Klick direkt im Windows Explorer öffnen. Sowohl in den Einstellungen unter „Dateien & Dokumente“ als auch über das Plus-Menü im Rad stehen dafür getrennte Schaltflächen für Datei und Ordner bereit; eingefügte Ordnerpfade aus der Zwischenablage werden ebenfalls automatisch erkannt.
+
 ## [0.10.5] - 2026-11-29
 
 #### Hinzugefügt
