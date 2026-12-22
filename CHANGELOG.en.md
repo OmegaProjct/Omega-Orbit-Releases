@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.10.8] - 2026-12-22
+
+#### Added
+- **Remove all pauses in the Converter (Audio)**: The Audio category in the Converter now includes a "Remove all pauses" tool. It detects silent stretches across the entire audio file and trims them using configurable threshold, minimum pause duration, and speech padding while leaving the original untouched.
+- **Re-trigger and resume pause trimming in Audio settings**: Directly in Audio settings, you can now pick an existing saved recording (MP3, WAV, FLAC) to scan for long silent pauses and open the familiar before/after trim report. Pending or interrupted trim offers are persisted across restarts so you can reopen or discard them with a single click.
+- **Clearer logging for silence trimming**: Start, completion, and errors during silence analysis and trimming are now recorded in the session log, making interrupted runs easy to diagnose.
+
+## [0.10.7] - 2026-12-12
+
+#### Added
+- **Separate audio sources for screen and camera recording**: In Video settings, you can now configure and mix up to 10 independent audio sources (microphones, Windows outputs/GoXLR, and individual applications) directly inside the "Screen" tab and the "Camera" tab.
+- **Audio source setup in the Setup Wizard**: The Onboarding steps for Screen Recording and Camera now also let you configure up to 10 audio sources each, and the final summary displays both counts separately.
+
+#### Fixed
+- **Removed dark rectangular overlay on the wheel's camera prompt**: Opening the camera prompt before starting a screen recording no longer places a dark rectangular backdrop across the desktop.
+
 ## [0.10.6] - 2026-12-11
 
 #### Added

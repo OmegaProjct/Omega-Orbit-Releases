@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.10.8] - 2026-12-22
+
+#### Hinzugefügt
+- **Alle Pausen im Konverter entfernen (Audio)**: Im Audio-Bereich des Konverters steht jetzt das Werkzeug „Alle Pausen entfernen“ bereit. Es erkennt stille Abschnitte in der gesamten Audiodatei und schneidet sie mit einstellbarer Schwelle, Mindestdauer und einem kurzen Puffer um Sprache herum heraus; das Original bleibt dabei unverändert.
+- **Pausen nachträglich in den Audio-Einstellungen entfernen & fortsetzen**: Direkt in den Audio-Einstellungen lässt sich nun eine bereits gespeicherte Aufnahme (MP3, WAV, FLAC) auf lange Pausen prüfen und im bekannten Zuschnitt-Bericht kürzen. Offene oder abgebrochene Zuschnitte bleiben zudem über einen Neustart hinweg erhalten und können dort mit einem Klick wieder geöffnet oder verworfen werden.
+- **Nachvollziehbarere Protokolle beim Stille-Zuschnitt**: Start, Abschluss und eventuelle Fehler beim Analysieren und Kürzen von Pausen werden nun im Sitzungsprotokoll vermerkt, damit sich abgebrochene Läufe sofort erkennen lassen.
+
+## [0.10.7] - 2026-12-12
+
+#### Hinzugefügt
+- **Getrennte Audioquellen für Bildschirm- und Kameraaufnahme**: In den Video-Einstellungen lassen sich nun direkt im Bereich „Bildschirm“ sowie im Bereich „Kamera“ jeweils bis zu 10 eigene Audioquellen (Mikrofone, Windows-Ausgänge/GoXLR und einzelne Programme) unabhängig voneinander festlegen und mischen.
+- **Audioquellen-Auswahl im Einrichtungs-Assistenten**: Auch im Onboarding können jetzt direkt in den Schritten für Bildschirmaufnahme und Webcam & Kamera jeweils bis zu 10 Audioquellen eingerichtet werden; die Abschluss-Übersicht zeigt beide Bereiche getrennt an.
+
+#### Behoben
+- **Kein dunkler rechteckiger Rand bei der Kamera-Abfrage am Rad**: Beim Öffnen der Kamera-Abfrage vor einer Bildschirmaufnahme erscheint kein störender dunkler Rahmen mehr über dem Desktop.
+
 ## [0.10.6] - 2026-12-11
 
 #### Hinzugefügt
